@@ -1,0 +1,59 @@
+This is a text file for notes for the networking module
+
+OSI:
+
+Application layer - This is the Layer the end user will be mainly interacting with.
+
+Presentation layer - This layer makes sure the data is in a readbale format etc. Translates the data
+between Application layer to Network layer. Mainly Data formatting.
+
+Session - Establishes connection to the applications and also maintains and terminates connections.
+
+Transport layer - This layer ensures the data packets are sent securely using the correct transport method
+
+Network layer - This Layer determines how the recipient will retrieve the data. Manages packets being sent
+
+Data link layer - This Layer provides node to node data transfer. Can possibly correct some errors.
+This data is organised and sent to the correct destination
+
+Physical Layer - the Physcial structure - Routers, Fibre, Wire etc. Transmits the raw Bit stream through physcial means
+
+DNS:
+
+DNS components are - Name servers, Name servers load up the settings and configuration for the domain.
+They handle the data from queries sent to them
+
+Authorative - Hold the actual DNS records. When queried, they provide IP address or domain Name
+
+Recursive - They query other name servers on behalf of a client / query
+
+Zone files - They contain the data about the domain and are stored inside the domain servers.
+They help name servers answer queries if the name server cant answer the query directly.
+
+Records - records are held in the zone files. This hold the data for the domain such as 
+A record - IPv4 address linked to domain
+AAAA - IPv6 address linked to domain.
+Nameserver information.
+Cname - Aliases of the domain.
+MX records - Mail server information for the domain
+TXT records - Stores text information about the domain
+
+DNS hierarchy:
+
+DNS Root - Top level.
+
+Top level domains - This sits under the root, contains data such as domain extensions - e.g. .com .org
+
+Authorative name servers - they host domains and contains zone files.
+
+Domain - specifically, the zone file.
+
+nslookup and dig - used to query DNS's. - They are two troubleshooting tips!
+
+
+Networking troubleshooting:
+
+use Ping, Traceroute, Nslookup
+
+
+
