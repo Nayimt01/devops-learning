@@ -1,6 +1,8 @@
 
 # I chose MD as it just looks nicer :)
 
+Website for hosting can be found at mohammedtdev.site or www.mohammedtdev.site :)
+
 So, this file will document the assignment task on how I ran a EC2 instance on AWS and enabled Ngginx.
 
 # Pre requisites:
