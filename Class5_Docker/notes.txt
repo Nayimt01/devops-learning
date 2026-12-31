@@ -1,1 +1,21 @@
 This is the notes from the Docker Module
+
+Docker - Lightweight way of running an App.
+
+Each application is run within a container - each container containing all the apps dependencies,
+libs / bins etc.
+
+Order is Infrastructure, Host OS, Docker engine, container.
+
+Infrastructure is the Physical hardware / Virtual hardware.
+Host OS is the operating system e.g. linux, windows etc.
+
+Docker file is the file which generates the image. The image is the blueprint, and the container runs the image.
+
+Commands in the DockerFile are:
+FROM 
+WORKDIR
+COPY
+RUN 
+EXPOSE
+CMD
