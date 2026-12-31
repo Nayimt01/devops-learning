@@ -1,5 +1,5 @@
-FLASK & REDIS - DOCKER MULTI-CONTAINER PROJECT
-PROJECT OVERVIEW
+Flask & Redis – Docker Multi-Container Project
+Project Overview
 
 This project involves building a simple multi-container application using Docker.
 
@@ -7,24 +7,23 @@ The application consists of a Python Flask web application and a Redis database.
 
 The Flask application has two routes:
 
-/ Displays a welcome message.
-/count Increments and displays a visit counter stored in Redis.
+/ – Displays a welcome message.
+/count – Increments and displays a visit counter stored in Redis.
 
 The aim of the exercise was to gain practical experience with Docker, containerisation, networking and Docker Compose.
 
-
-TECHNOLOGIES USED
+Technologies Used
 Python
 Flask
 Redis
 Docker
 Docker Compose
 Git and GitHub
-MY APPROACH
+My Approach
 
 I decided to separate the application and database into two individual containers.
 
-WEB APPLICATION:
+Web Application
 
 I created a Python Flask application with two routes.
 
@@ -32,13 +31,13 @@ The homepage displays a welcome message, while the /count route connects to Redi
 
 I created a Dockerfile inside the Web directory using an official Python image. This installs the required dependencies, copies the application files and starts the Flask application.
 
-REDIS DATABASE:
+Redis Database
 
 I used the official Redis Docker image to provide the database service.
 
 Redis stores the visit counter as a key-value pair, allowing the Flask application to retrieve and update the value.
 
-DOCKER COMPOSE:
+Docker Compose
 
 I created a docker-compose.yml file in the main Docker directory.
 
@@ -48,32 +47,45 @@ Both containers are connected through a shared Docker network, allowing them to 
 
 I also included a Redis health check to ensure the database is ready before the Flask application starts.
 
-HOW TO RUN THE PROJECT
-Open a terminal in the main Docker directory.
-Build and start the containers:
+How to Run the Project
+1. Navigate to the Project Directory
 
+Open a terminal in the main Docker directory.
+
+2. Build and Start the Containers
+
+Run:
+
+bash
 docker compose up --build
+
+3. Test the Application
 
 Open a browser and test the following addresses:
 
-Welcome page: http://localhost:5000
+Welcome page:
 
-Visit counter: http://localhost:5000/count
+http://localhost:5000
+
+Visit counter:
+
+http://localhost:5000/count
 
 Refresh the /count page to see the counter increment.
-Check the running containers:
 
+4. Check the Running Containers
+bash
 docker compose ps
 
-View the container logs:
-
+5. View the Container Logs
+bash
 docker compose logs
 
-Stop the containers:
-
+6. Stop the Containers
+bash
 docker compose down
 
-WHAT I LEARNT
+What I Learnt
 
 This project helped me develop a better understanding of how Docker works when running multiple services together.
 
@@ -88,9 +100,8 @@ How to connect a Python application to a Redis database.
 How to use environment variables to configure containers.
 How to use health checks to manage service dependencies.
 How to build, start, stop and inspect Docker containers.
-CHALLENGES AND HOW I SOLVED THEM
-
-CONNECTING FLASK TO REDIS:
+Challenges and How I Solved Them
+Connecting Flask to Redis
 
 One thing I needed to understand was how the Flask container communicates with Redis.
 
@@ -98,13 +109,13 @@ Initially, it is easy to assume that localhost should be used when connecting to
 
 I solved this by using the Redis service name defined in Docker Compose as the hostname. Docker's internal networking allows the Flask container to locate Redis automatically.
 
-CONTAINER STARTUP ORDER:
+Container Startup Order
 
 The Flask application relies on Redis being available when it starts.
 
 To help avoid connection issues, I added a Redis health check and configured Docker Compose to wait until Redis was healthy before starting Flask.
 
-INSTALLING PYTHON DEPENDENCIES:
+Installing Python Dependencies
 
 The Flask application requires additional Python packages to run.
 
@@ -112,7 +123,7 @@ I created a requirements.txt file and configured the Dockerfile to install these
 
 This makes the application easier to rebuild and deploy.
 
-FUTURE IMPROVEMENTS
+Future Improvements
 
 This project provides a good starting point for developing my DevOps skills further.
 
@@ -125,7 +136,7 @@ Creating a CI/CD pipeline using GitHub Actions.
 Building and publishing Docker images to Docker Hub.
 Deploying the application using Kubernetes.
 Exploring monitoring and logging tools.
-CONCLUSION
+Conclusion
 
 Overall, this challenge gave me practical experience building and running a multi-container application using Docker.
 
@@ -133,4 +144,4 @@ I now have a better understanding of how Dockerfiles, containers, networking and
 
 This project will also provide a foundation for my next DevOps modules, particularly CI/CD and Kubernetes.
 
-PROJECT STATUS: COMPLETED
+Project Status: Completed
